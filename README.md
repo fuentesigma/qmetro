@@ -4,8 +4,7 @@ Jesús Fuentes Aguilar — University of Luxembourg
 <jesus.fuentes@uni.lu>
 
 This repository contains the two Python scripts used to produce the figures
-of the manuscript *Evolution Loops in Quantum Sensing* (submitted to
-*Discover Quantum Science*). No external data is required: every quantity is
+of the manuscript *Evolution Loops in Quantum Sensing*. No external data is required: every quantity is
 computed by direct numerical evaluation of the analytical expressions derived
 in the paper.
 
